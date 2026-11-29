@@ -1,0 +1,6 @@
+﻿C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppBuild.targets(550,5): warning MSB8028: The intermediate directory (x64\Debug\) contains files shared from another project (UnitTest12.1С.vcxproj).  This can lead to incorrect clean and rebuild behavior.
+  pch.cpp
+  lab12.1C.c
+  UnitTest12.1C.cpp
+     Creating library D:\Student\lab12.1_C\x64\Debug\UnitTest12.1C.lib and object D:\Student\lab12.1_C\x64\Debug\UnitTest12.1C.exp
+  UnitTest12.1С.vcxproj -> D:\Student\lab12.1_C\x64\Debug\UnitTest12.1C.dll
